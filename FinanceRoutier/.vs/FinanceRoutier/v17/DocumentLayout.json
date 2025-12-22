@@ -1,102 +1,12 @@
 {
   "Version": 1,
   "WorkspaceRootPath": "C:\\GIT\\FinanceScout\\FinanceRoutier\\",
-  "Documents": [
-    {
-      "AbsoluteMoniker": "D:0:0:{1AB47AFF-1513-42B2-9082-586B9A8D0657}|Api\\Api.csproj|c:\\git\\financescout\\financeroutier\\api\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{1AB47AFF-1513-42B2-9082-586B9A8D0657}|Api\\Api.csproj|solutionrelative:api\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1AB47AFF-1513-42B2-9082-586B9A8D0657}|Api\\Api.csproj|c:\\git\\financescout\\financeroutier\\api\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1AB47AFF-1513-42B2-9082-586B9A8D0657}|Api\\Api.csproj|solutionrelative:api\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1AB47AFF-1513-42B2-9082-586B9A8D0657}|Api\\Api.csproj|c:\\git\\financescout\\financeroutier\\api\\wwwroot\\css\\input.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{1AB47AFF-1513-42B2-9082-586B9A8D0657}|Api\\Api.csproj|solutionrelative:api\\wwwroot\\css\\input.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1AB47AFF-1513-42B2-9082-586B9A8D0657}|Api\\Api.csproj|c:\\git\\financescout\\financeroutier\\api\\wwwroot\\css\\tailwind.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}",
-      "RelativeMoniker": "D:0:0:{1AB47AFF-1513-42B2-9082-586B9A8D0657}|Api\\Api.csproj|solutionrelative:api\\wwwroot\\css\\tailwind.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{1AB47AFF-1513-42B2-9082-586B9A8D0657}|Api\\Api.csproj|c:\\git\\financescout\\financeroutier\\api\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
-      "RelativeMoniker": "D:0:0:{1AB47AFF-1513-42B2-9082-586B9A8D0657}|Api\\Api.csproj|solutionrelative:api\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    }
-  ],
+  "Documents": [],
   "DocumentGroupContainers": [
     {
       "Orientation": 0,
       "VerticalTabListWidth": 256,
-      "DocumentGroups": [
-        {
-          "DockedWidth": 200,
-          "SelectedChildIndex": 1,
-          "Children": [
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\GIT\\FinanceScout\\FinanceRoutier\\Api\\Views\\Home\\Index.cshtml",
-              "RelativeDocumentMoniker": "Api\\Views\\Home\\Index.cshtml",
-              "ToolTip": "C:\\GIT\\FinanceScout\\FinanceRoutier\\Api\\Views\\Home\\Index.cshtml",
-              "RelativeToolTip": "Api\\Views\\Home\\Index.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAKAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-23T02:12:48.505Z",
-              "IsPinned": true
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "HomeController.cs",
-              "DocumentMoniker": "C:\\GIT\\FinanceScout\\FinanceRoutier\\Api\\Controllers\\HomeController.cs",
-              "RelativeDocumentMoniker": "Api\\Controllers\\HomeController.cs",
-              "ToolTip": "C:\\GIT\\FinanceScout\\FinanceRoutier\\Api\\Controllers\\HomeController.cs",
-              "RelativeToolTip": "Api\\Controllers\\HomeController.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-09-23T02:23:00.542Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "tailwind.css",
-              "DocumentMoniker": "C:\\GIT\\FinanceScout\\FinanceRoutier\\Api\\wwwroot\\css\\tailwind.css",
-              "RelativeDocumentMoniker": "Api\\wwwroot\\css\\tailwind.css",
-              "ToolTip": "C:\\GIT\\FinanceScout\\FinanceRoutier\\Api\\wwwroot\\css\\tailwind.css",
-              "RelativeToolTip": "Api\\wwwroot\\css\\tailwind.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAI4AAAACAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-09-23T02:19:28.943Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "input.css",
-              "DocumentMoniker": "C:\\GIT\\FinanceScout\\FinanceRoutier\\Api\\wwwroot\\css\\input.css",
-              "RelativeDocumentMoniker": "Api\\wwwroot\\css\\input.css",
-              "ToolTip": "C:\\GIT\\FinanceScout\\FinanceRoutier\\Api\\wwwroot\\css\\input.css",
-              "RelativeToolTip": "Api\\wwwroot\\css\\input.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAWAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-09-23T02:15:19.895Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\GIT\\FinanceScout\\FinanceRoutier\\Api\\Views\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "Api\\Views\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\GIT\\FinanceScout\\FinanceRoutier\\Api\\Views\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "Api\\Views\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAzAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-09-23T02:11:40.942Z"
-            }
-          ]
-        }
-      ]
+      "DocumentGroups": []
     }
   ]
 }
