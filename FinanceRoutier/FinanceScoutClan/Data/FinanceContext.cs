@@ -12,5 +12,6 @@ namespace FinanceScoutClan.Data
             public DbSet<Clan> Clans { get; set; }
             public DbSet<Transactions> Transactions { get; set; }
             public DbSet<CategorieFinance> CategoriesFinance { get; set; }
+            public DbSet<Projet> Projets { get; set; }
     }
 }

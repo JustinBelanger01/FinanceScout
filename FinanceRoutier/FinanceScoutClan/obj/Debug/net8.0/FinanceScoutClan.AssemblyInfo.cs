@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("FinanceScoutClan")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+df01e5629df6521a8aa1d953f97569dced604df8")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+fd5615a4c29a02b7a1ec23cf5b2751f179246501")]
 [assembly: System.Reflection.AssemblyProductAttribute("FinanceScoutClan")]
 [assembly: System.Reflection.AssemblyTitleAttribute("FinanceScoutClan")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

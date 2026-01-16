@@ -15,5 +15,7 @@ namespace FinanceScoutClan.Models.Models
         public bool isActive { get; set; }
         public bool softDelete { get; set; }
         public Clan clan { get; set; }
+        public float solde { get; set; }
+
     }
 }
